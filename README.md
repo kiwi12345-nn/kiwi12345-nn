@@ -12,8 +12,7 @@ junior role in C/C++ and Linux, backend, or data/AI.
 - **[copd-dashboard](https://github.com/kiwi12345-nn/copd-dashboard)**: React
   dashboard that shows live vital signs and alert levels.
 
-My graduation project also includes ESP32-S3 firmware in C/C++ (Arduino) that
-reads sensors and sends data over MQTT.
+- **[copd-firmware](https://github.com/kiwi12345-nn/copd-firmware)**: ESP32-S3 firmware in C/C++ (Arduino) that reads the sensors, decides an alert level on the device and sends the data over MQTT.
 
 ## Skills I use
 
