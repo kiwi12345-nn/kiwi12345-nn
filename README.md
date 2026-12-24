@@ -1,8 +1,5 @@
 # Hi, I'm Ngoc 👋
 
-Recently graduated IT student in Ho Chi Minh City, looking for an internship or
-junior role in C/C++ and Linux, backend, or data/AI.
-
 ## What I've built
 
 - **[copd-devops](https://github.com/kiwi12345-nn/copd-devops)**: Dockerized
